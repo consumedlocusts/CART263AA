@@ -3,13 +3,19 @@ class CardReading {
     //holds all the catomancy knowlege for the future ,
     // generates meaning text from the three cards drawn and then combines them simply
     //SUIT MEANINGGS
+    //hearts = xxx
+    //diamonds= vearth
+    //clubs=justice
+    //spades= mortality
+
+    //COVERS
     this.suitMeanings = {
       Hearts: " the inner world —+- feelings, connection, and longing",
       Diamonds: " the material world —+- movement, exchange, and change",
       Clubs: " ambition and effort —+- work, friction, and growth",
       Spades: " difficulty and truth —+- loss, challenge, and hard knowledge",
     };
-    //RANK MEANIGS:
+    //RANK MEANIGS/WHEN FLIPPED OVER
     this.rankMeanings = {
       Ace: " a beginning —+- something is arriving or opening",
       2: " duality —+++- a choice, a pairing, or a balance to find",

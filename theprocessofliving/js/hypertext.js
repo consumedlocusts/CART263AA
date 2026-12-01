@@ -92,10 +92,8 @@ function injectReadingLinks(cards) {
 
   //second-level expansionsreached from inside the first ones s
   let deepExpansions = {
-    "expand-hearts-deep":
-      "The ten of cups empties itself. The ace refills from nothing.",
-    "expand-diamonds-deep":
-      "A coin passed between strangers is a sentence with no subject.",
+    "expand-hearts-deep": "xxxx empties itself. The xxx refills from nothing.",
+    "expand-diamonds-deep": "XXX",
     "expand-clubs-deep":
       "Effort is the only evidence we leave that does not decay.",
     "expand-spades-deep":

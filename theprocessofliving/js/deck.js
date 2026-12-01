@@ -6,10 +6,10 @@ class Deck {
   constructor() {
     //from soruce, the four suits with the leter file names (THESE ARE The temporary basic ones from a free png image foder souced online)
     this.suits = [
-      { name: "Hearts", code: "_of_hearts" },
-      { name: "Diamonds", code: "_of_diamonds" },
-      { name: "Clubs", code: "_of_clubs" },
-      { name: "Spades", code: "_of_spades" },
+      { name: "Hearts", code: "_of_hearts" }, //unkown
+      { name: "Diamonds", code: "_of_diamonds" }, //vearth
+      { name: "Clubs", code: "_of_clubs" }, // justice
+      { name: "Spades", code: "_of_spades" }, //mortality
     ];
     //the 13 ranks
     this.ranks = [
